@@ -12,7 +12,7 @@ import { VscVscode } from "react-icons/vsc";
 // ✅ Custom wrappers for external logos
 const CrystalReportsIcon = () => (
   <img
-    src="/public/assets/SAP-Crystal-Reports.png"
+    src="/assets/SAP-Crystal-Reports.png"
     alt="Crystal Reports"
     className="w-12 h-12 mx-auto"
   />
@@ -20,7 +20,7 @@ const CrystalReportsIcon = () => (
 
 const SignalRIcon = () => (
   <img
-    src="/public/assets/10052-icon-service-SignalR.svg"
+    src="/assets/10052-icon-service-SignalR.svg"
     alt="SignalR"
     className="w-12 h-12 mx-auto"
   />
@@ -28,7 +28,7 @@ const SignalRIcon = () => (
 
 const VisualStudio = () => (
   <img
-    src="/public/assets/VisualStudio.png"
+    src="/assets/VisualStudio.png"
     alt="VisualStudio"
     className="w-12 h-12 mx-auto"
   />

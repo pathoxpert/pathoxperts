@@ -27,7 +27,7 @@ import {
 } from 'react-icons/si';
 const CrystalReportsIcon = () => (
   <img
-    src="/public/assets/SAP-Crystal-Reports.png"
+    src="/assets/SAP-Crystal-Reports.png"
     alt="Crystal Reports"
     className="w-6 h-6 mx-auto"
   />
